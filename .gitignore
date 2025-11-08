@@ -1,0 +1,23 @@
+# Archivos específicos de macOS
+.DS_Store
+
+# Directorios de compilación y artefactos de Xcode
+# Directorio de compilación de SwiftPM (o Xcode)
+.build/
+
+# Directorios de compilación de proyectos de Xcode (si usas un proyecto Xcode)
+build/
+DerivedData/
+
+# Archivos de la configuración de usuario de Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserdatad/
+
+# Archivos de caché
+.swiftpm/
+.swiftmodule/
+.swift-version
+
+# Archivos de caché del Swift Playground (si los usas)
+.playground/
