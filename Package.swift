@@ -2,21 +2,21 @@
 import PackageDescription
 
 let package = Package(
-    name: "BelloValidationSDK",
+    name: "LuhnifySDK",
     platforms: [
         .iOS(.v15), 
-        .macOS(.v14) // Ajuste para versiones modernas
+        .macOS(.v14)
     ],
     products: [
         .library(
-            name: "BelloValidationSDK",
-            targets: ["BelloValidationSDK"]),
+            name: "LuhnifySDK",
+            targets: ["LuhnifySDK"]),
     ],
     targets: [
         .target(
-            name: "BelloValidationSDK"),
+            name: "LuhnifySDK"),
         .testTarget(
-            name: "BelloValidationSDKTests",
-            dependencies: ["BelloValidationSDK"]),
+            name: "LuhnifySDKTests",
+            dependencies: ["LuhnifySDK"]),
     ]
 )
