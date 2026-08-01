@@ -6,7 +6,7 @@ public final class ValidationClient {
     private let baseURL: URL
     private let urlSession: URLSession
 
-    public init(apiKey: String, baseURL: String = "https://api.luhnify.com/", urlSession: URLSession = .shared) {
+    public init(apiKey: String, baseURL: String = "https://luhnify.com/", urlSession: URLSession = .shared) {
         self.apiKey = apiKey
         guard let url = URL(string: baseURL) else {
             fatalError("Invalid base URL provided.")
@@ -17,7 +17,7 @@ public final class ValidationClient {
     
     public func validateDocument(payload: ValidationPayload) async throws -> ValidationResult {
         
-        let url = baseURL.appendingPathComponent("v1/validate")
+        let url = baseURL.appendingPathComponent("api/v1/validate")
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
         
